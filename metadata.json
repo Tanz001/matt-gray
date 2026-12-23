@@ -1,0 +1,6 @@
+{
+  "name": "The Founder OS Newsletter",
+  "description": "A founder's route map newsletter by Matt Gray. Build trust, share your expertise, and stay visible with one system a week.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
